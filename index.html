@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>ГИП-Портал — управление проектированием</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/gip-portal-abt/assets/index-DfkrsOWJ.js"></script>
+    <link rel="modulepreload" crossorigin href="/gip-portal-abt/assets/charts-C06Ga_vU.js">
+    <link rel="stylesheet" crossorigin href="/gip-portal-abt/assets/index-BHlvw_jO.css">
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot" style="font-family: Inter, Segoe UI, sans-serif; padding: 48px 20px; text-align: center; color: #545d75">
+        <p style="font-size: 16px; font-weight: 600; color: #1b1f2b">Загрузка ГИП-Портала…</p>
+        <p style="font-size: 13px">Если это сообщение не исчезло через 10 секунд, обновите страницу.</p>
+      </div>
+    </div>
+    <script>
+      window.__bootError = '';
+      window.addEventListener('error', function (e) {
+        window.__bootError = (e && e.message) || 'неизвестная ошибка';
+      });
+      window.addEventListener('unhandledrejection', function (e) {
+        window.__bootError = (e && e.reason && e.reason.message) || 'ошибка загрузки модуля';
+      });
+      setTimeout(function () {
+        var root = document.getElementById('root');
+        if (root && !root.getAttribute('data-rendered')) {
+          root.innerHTML =
+            '<div style="font-family: Inter, Segoe UI, sans-serif; padding: 40px 20px; text-align: center">' +
+            '<p style="font-size: 16px; font-weight: 600; color: #b91c1c">Приложение не загрузилось</p>' +
+            '<p style="font-size: 13px; color: #545d75; max-width: 560px; margin: 8px auto">' +
+            'Файлы приложения не дошли до браузера. Это сетевое ограничение, а не ошибка данных. ' +
+            'Проверьте связь и обновите страницу.</p>' +
+            '<p style="font-size: 11px; color: #8892a8; word-break: break-word; max-width: 560px; margin: 8px auto" id="boot-detail"></p>' +
+            '</div>';
+          var detail = document.getElementById('boot-detail');
+          if (detail) detail.textContent = window.__bootError ? 'Детали: ' + window.__bootError : '';
+        }
+      }, 10000);
+    </script>
+  </body>
+</html>
